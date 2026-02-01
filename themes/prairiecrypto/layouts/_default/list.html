@@ -1,0 +1,25 @@
+{{ define "main" }}
+<section class="section">
+    <div class="container">
+        <h1>{{ .Title }}</h1>
+        {{ if .Content }}
+        <div style="margin-bottom: 2rem;">
+            {{ .Content }}
+        </div>
+        {{ end }}
+        
+        <div class="blog-grid">
+            {{ range .Pages }}
+            <article class="post-card">
+                <div class="post-card-image">₿</div>
+                <div class="post-card-content">
+                    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+                    <p class="excerpt">{{ .Summary | truncate 150 }}</p>
+                    <div class="meta">{{ .Date.Format "January 2, 2006" }} • {{ .ReadingTime }} min read</div>
+                </div>
+            </article>
+            {{ end }}
+        </div>
+    </div>
+</section>
+{{ end }}

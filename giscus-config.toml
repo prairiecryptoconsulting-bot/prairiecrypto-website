@@ -1,0 +1,18 @@
+# Giscus Configuration
+# 
+# To enable comments:
+# 1. Create a GitHub repository (e.g., "prairiecrypto-discussions")
+# 2. Enable Discussions in that repo (Settings → Features → Discussions)
+# 3. Install Giscus app: https://github.com/apps/giscus
+# 4. Go to https://giscus.app and generate your config
+# 5. Replace the placeholder values below
+
+[params.giscus]
+  enabled = true
+  repo = "YOUR_USERNAME/prairiecrypto-discussions"  # Change this!
+  repoId = "YOUR_REPO_ID"  # Get from giscus.app
+  category = "General"
+  categoryId = "YOUR_CATEGORY_ID"  # Get from giscus.app
+  mapping = "pathname"
+  reactions = true
+  theme = "light"

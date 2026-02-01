@@ -1,0 +1,44 @@
+baseURL = 'https://prairiecrypto.netlify.app'
+languageCode = 'en-us'
+title = 'Prairie Crypto'
+theme = 'prairiecrypto'
+
+[params]
+  author = 'Prairie Crypto Consulting'
+  description = 'Your Bitcoin community in Swift Current, Saskatchewan'
+  email = 'prairiecryptoconsulting@gmail.com'
+  location = 'Swift Current, Saskatchewan'
+  
+[params.social]
+  instagram = 'https://www.instagram.com/john_jordaan/'
+  facebook = 'https://www.facebook.com/prairiecrypto'
+  twitter = 'https://www.twitter.com/cryptoprairie'
+  youtube = 'https://www.youtube.com/user/prairiecryptoconsulting'
+
+[menu]
+  [[menu.main]]
+    name = 'Home'
+    url = '/'
+    weight = 10
+  [[menu.main]]
+    name = 'Blog'
+    url = '/posts/'
+    weight = 20
+  [[menu.main]]
+    name = 'About'
+    url = '/about/'
+    weight = 30
+  [[menu.main]]
+    name = 'Contact'
+    url = '/contact/'
+    weight = 40
+
+[taxonomies]
+  category = 'categories'
+  tag = 'tags'
+
+[permalinks]
+  posts = '/:title/'
+
+[markup.goldmark.renderer]
+  unsafe = true

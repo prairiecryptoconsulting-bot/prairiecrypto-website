@@ -1,0 +1,13 @@
+name = "Prairie Crypto"
+license = "MIT"
+licenselink = ""
+description = "A modern, responsive theme for Prairie Crypto"
+homepage = "https://prairiecrypto.ca"
+demosite = "https://prairiecrypto.ca"
+tags = ["blog", "responsive", "clean", "crypto", "bitcoin"]
+features = ["responsive", "blog", "customizable"]
+min_version = "0.100.0"
+
+[author]
+  name = "Prairie Crypto"
+  homepage = "https://prairiecrypto.ca"

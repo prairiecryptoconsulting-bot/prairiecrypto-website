@@ -1,0 +1,47 @@
+{{ define "main" }}
+<article>
+    <header class="post-header">
+        <div class="container">
+            <h1>{{ .Title }}</h1>
+            <div class="meta">
+                <time>{{ .Date.Format "January 2, 2006" }}</time> • 
+                {{ .ReadingTime }} min read
+                {{ if .Params.author }} • {{ .Params.author }}{{ end }}
+            </div>
+            {{ if .Params.categories }}
+            <div class="categories" style="margin-top: 0.5rem;">
+                {{ range .Params.categories }}
+                <span class="category-badge">{{ . }}</span>
+                {{ end }}
+            </div>
+            {{ end }}
+        </div>
+    </header>
+    
+    <div class="post-content">
+        {{ .Content }}
+    </div>
+    
+    <!-- Comments Section -->
+    <div class="container" style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #e5e5e5;">
+        <h2 style="margin-bottom: 1.5rem; color: #1A1A2E;">💬 Comments</h2>
+        <p style="color: #666; margin-bottom: 1.5rem;">Join the discussion! Share your thoughts or ask questions.</p>
+        
+        <script src="https://giscus.app/client.js"
+            data-repo="YOUR_USERNAME/prairiecrypto-discussions"
+            data-repo-id="YOUR_REPO_ID"
+            data-category="General"
+            data-category-id="YOUR_CATEGORY_ID"
+            data-mapping="pathname"
+            data-strict="0"
+            data-reactions-enabled="1"
+            data-emit-metadata="0"
+            data-input-position="top"
+            data-theme="light"
+            data-lang="en"
+            crossorigin="anonymous"
+            async>
+        </script>
+    </div>
+</article>
+{{ end }}

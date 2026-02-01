@@ -1,0 +1,68 @@
+{{ define "main" }}
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <h1>Welcome to Prairie Crypto</h1>
+        <p>Your local Bitcoin and cryptocurrency community in Swift Current, Saskatchewan. Learn, share, and grow with fellow enthusiasts.</p>
+        <a href="/contact/" class="cta-button">Join the Community</a>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="section section-alt">
+    <div class="container">
+        <h2>What We're About</h2>
+        <p>Prairie Crypto is a community for Saskatchewan residents interested in Bitcoin and cryptocurrency. Whether you're just getting started or you've been in the space for years, you'll find valuable resources and like-minded people here.</p>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="icon">📚</div>
+                <h3>Learn</h3>
+                <p>Access guides on wallets, exchanges, security, and more. All tailored for Canadian users.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">🤝</div>
+                <h3>Connect</h3>
+                <p>Join discussions with local enthusiasts. Share experiences and get advice from the community.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">🛡️</div>
+                <h3>Stay Secure</h3>
+                <p>Learn best practices for keeping your crypto safe. Reviews of tools and services we trust.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">🏪</div>
+                <h3>Local Business</h3>
+                <p>Discover Saskatchewan businesses that accept Bitcoin and cryptocurrency payments.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Latest Posts Section -->
+<section class="section">
+    <div class="container">
+        <h2>Latest from the Blog</h2>
+        <p>Explore our guides, reviews, and insights on Bitcoin and cryptocurrency.</p>
+        
+        <div class="blog-grid">
+            {{ range first 3 (where .Site.RegularPages "Type" "posts") }}
+            <article class="post-card">
+                <div class="post-card-image">₿</div>
+                <div class="post-card-content">
+                    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+                    <p class="excerpt">{{ .Summary | truncate 150 }}</p>
+                    <div class="meta">{{ .Date.Format "January 2, 2006" }} • {{ .ReadingTime }} min read</div>
+                </div>
+            </article>
+            {{ end }}
+        </div>
+        
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="/posts/" class="cta-button">View All Posts</a>
+        </div>
+    </div>
+</section>
+
+{{ end }}
