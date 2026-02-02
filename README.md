@@ -2,6 +2,8 @@
 
 A modern, fast static website for Prairie Crypto — your Saskatchewan Bitcoin and cryptocurrency community.
 
+**Last updated:** February 2, 2026
+
 ## 🚀 Features
 
 - **Blazing Fast** — Static HTML/CSS, no databases or slow loading
